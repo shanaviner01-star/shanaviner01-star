@@ -8,10 +8,10 @@ I build **AI agents and automations** that take busywork off people's plates.
 - 🎯 Looking for full-time roles in **AI automation, solutions engineering and AI product** starting summer 2027
 
 #### 🛠️ What I work with
-**Languages:** Python · Java · JSON
-**AI:** agent design · prompt engineering · LLM workflows · MCP servers · agent evaluation
-**Automation:** n8n · REST APIs · webhooks · Canvas API
-**Build tools:** Lovable · Manus · Claude · ChatGPT · Gemini · raia AI
+- **Languages:** Python · Java · JSON
+- **AI:** agent design · prompt engineering · LLM workflows · MCP servers · agent evaluation
+- **Automation:** n8n · REST APIs · webhooks · Canvas API
+- **Build tools:** Lovable · Manus · Claude · ChatGPT · Gemini · raia AI
 
 #### 📌 Featured projects
 
